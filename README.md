@@ -8,9 +8,9 @@ The purpose of this project is to evaluate the application's functionality, iden
 ## Testing Information
 - **Testing Type:** Manual Testing
 - **Browser:** Google Chrome
-- **Test Cases:** 11
+- **Test Cases:** 13
 - **Bug Reports:** 5
-- **Test Execution:** 6 Passed / 5 Failed
+- **Test Execution:** 8 Passed / 5 Failed
 
 ## Test Scope
 - Page Availability
@@ -20,6 +20,8 @@ The purpose of this project is to evaluate the application's functionality, iden
 - Custom Date Format
 - Date Range
 - Invalid Date and Time Input
+- Copy Generated Dates to Clipboard
+-  Download Generated Dates
 
 ## Deliverables
 - **Test Report:** Overall testing results and summary
